@@ -18,15 +18,12 @@ export const getSocket = (): Socket => {
     });
 
     socket.on("connect", () => {
-      console.log("[Ziga POS] Socket.IO Connected:", socket?.id);
     });
 
     socket.on("disconnect", (reason) => {
-      console.log("[Ziga POS] Socket.IO Disconnected:", reason);
     });
 
     socket.on("connect_error", (err) => {
-      console.warn("[Ziga POS] Socket.IO connection warning:", err.message);
     });
   }
 

@@ -41,7 +41,6 @@ api.interceptors.response.use(
   },
   (error) => {
     if (error.response?.data?.message) {
-      console.warn("[API Error Response]:", error.response.data.message);
     }
 
     if (error.response?.status === 401) {
