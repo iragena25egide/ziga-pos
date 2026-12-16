@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const rawBaseUrl =
-  process.env.NEXT_PUBLIC_API_URL || "https://194.164.72.181.nip.io/api";
+  process.env.NEXT_PUBLIC_API_URL || "http://194.164.72.181.nip.io:6500/api";
 
 const api = axios.create({
   baseURL: rawBaseUrl,

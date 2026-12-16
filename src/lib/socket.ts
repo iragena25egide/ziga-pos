@@ -4,7 +4,7 @@ let socket: Socket | null = null;
 
 export const getSocket = (): Socket => {
   if (!socket) {
-    let baseUrl = process.env.NEXT_PUBLIC_SOCKET_URL || process.env.NEXT_PUBLIC_API_URL || "https://194.164.72.181.nip.io";
+    let baseUrl = process.env.NEXT_PUBLIC_SOCKET_URL || process.env.NEXT_PUBLIC_API_URL || "http://194.164.72.181.nip.io:6500";
     
     // Normalize: remove trailing slash and '/api'
     baseUrl = baseUrl.replace(/\/api\/?$/, "").replace(/\/$/, "");
